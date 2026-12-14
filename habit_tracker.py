@@ -1,3 +1,6 @@
+#Note: This is a project i made that tracks ur habits using an api but the website is undated therefore this code will not work
+
+
 import requests
 from datetime import datetime
 
