@@ -1,6 +1,6 @@
 from tkinter import *
 import math
-# ---------------------------- CONSTANTS ------------------------------- #
+
 PINK = "#e2979c"
 RED = "#e7305b"
 GREEN = "#9bdeac"
@@ -11,9 +11,6 @@ SHORT_BREAK_MIN = 5
 LONG_BREAK_MIN = 20
 reps = 0
 timer = None
-
-# ---------------------------- TIMER RESET ------------------------------- # 
-
 
 def reset_timer():
     global reps, timer
@@ -27,8 +24,6 @@ def reset_timer():
     check_marks.config(text="")
     reps = 0
 
-
-# ---------------------------- TIMER MECHANISM ------------------------------- # 
 
 def start_timer():
     global reps
@@ -48,8 +43,6 @@ def start_timer():
         count_down(work_sec)
         title_label.config(text="Work", fg=GREEN)
 
-
-# ---------------------------- COUNTDOWN MECHANISM ------------------------------- #
 def count_down(count):
 
     count_min = math.floor(count / 60)
@@ -70,7 +63,7 @@ def count_down(count):
         check_marks.config(text=marks)
 
 
-# ---------------------------- UI SETUP ------------------------------- #
+
 window = Tk()
 window.title("Pomodoro")
 window.config(padx=100, pady=50, bg=YELLOW)
